@@ -1,0 +1,8 @@
+{
+  "name": "Christmas Gift Tag Maker",
+  "description": "Customize tag layouts, recipient names, messages & styles",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
